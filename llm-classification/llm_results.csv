@@ -1,0 +1,63 @@
+descriptor,human_label,llm_label,correct
+Loud Music/Party,noise,noise,1
+Blocked Hydrant,parking,parking,1
+Banging/Pounding,noise,noise,1
+Loud Talking,noise,noise,1
+No Access,parking,parking,1
+Car/Truck Music,noise,noise,1
+Commercial Overnight Parking,parking,parking,1
+Posted Parking Sign Violation,parking,parking,1
+PESTS,sanitation,sanitation,1
+Partial Access,parking,parking,1
+Blocked Bike Lane,parking,parking,1
+Blocked Sidewalk,parking,parking,1
+Double Parked Blocking Traffic,parking,parking,1
+Parking Permit Improper Use,parking,parking,1
+With License Plate,parking,parking,1
+CEILING,housing,housing,1
+GARBAGE/RECYCLING STORAGE,sanitation,sanitation,1
+Blocked Crosswalk,parking,parking,1
+Trash,sanitation,sanitation,1
+Engine Idling,noise,parking,0
+Rat Sighting,sanitation,sanitation,1
+Hydrant Running (WC3),water,water,1
+MOLD,sanitation,housing,0
+Hydrant Running Full (WA4),water,water,1
+Double Parked Blocking Vehicle,parking,parking,1
+Loud Television,noise,noise,1
+Car/Truck Horn,noise,noise,1
+WALL,housing,housing,1
+WATER SUPPLY,housing,water,0
+ENTIRE BUILDING,housing,housing,1
+Noise: Construction Before/After Hours (NM1),noise,noise,1
+Overnight Commercial Storage,parking,parking,1
+BASIN/SINK,housing,housing,1
+License Plate Obscured,parking,parking,1
+Noise: Alarms (NR3),noise,noise,1
+Condition Attracting Rodents,sanitation,sanitation,1
+TOILET,housing,housing,1
+Paper License Plates,parking,parking,1
+"Noise, Barking Dog (NR5)",noise,noise,1
+APARTMENT ONLY,housing,housing,1
+BATHTUB/SHOWER,housing,housing,1
+Unauthorized Bus Layover,parking,parking,1
+SEWAGE,sanitation,sanitation,1
+LOW WATER PRESSURE - WLWP,water,water,1
+Broken Glass,sanitation,sanitation,1
+Dog,noise,sanitation,0
+Construction,noise,noise,1
+Hydrant Leaking (WC1),water,water,1
+Hydrant Knocked Over/Missing (WC),water,water,1
+Hydrant Defective (WC2),water,water,1
+Detached Trailer,parking,parking,1
+RADIATOR,housing,housing,1
+No Water (WNW),water,water,1
+Possible Water Main Break (Use Comments) (WA1),water,water,1
+Air Conditioner/Ventilation,noise,housing,0
+Bulky Recycling,sanitation,sanitation,1
+"Noise: Boat(Engine,Music,Etc) (NR10)",noise,noise,1
+Recycling - Paper/Metal/Glass/Rigid Plastic,sanitation,sanitation,1
+Noise: air condition/ventilation equipment (NV1),noise,noise,1
+Bulky Trash,sanitation,sanitation,1
+Animal Other Than Dog,noise,sanitation,0
+Private Garbage Truck,noise,sanitation,0
