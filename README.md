@@ -1,5 +1,6 @@
 # NYC 311 Service-Request Analytics & Forecasting
 Independent analytics portfolio using public NYC 311 service-request data as proxies for demand and contact-driver analysis. Not customer-service conversation or contact-center data.
+
 Independent portfolio project by Mir Fuad, using public NYC 311 service-request data, June 1 to August 31, 2026, 1,006,899 requests.
 ## Projects
 - forecasting: Weekly demand forecasting. Trimmed 4-week moving average, average MAE 1,445 versus naive 1,725, 16.3 percent improvement across four rolling-origin splits.
