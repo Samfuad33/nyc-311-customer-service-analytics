@@ -1,4 +1,5 @@
-# NYC 311 Customer Service Analytics
+# NYC 311 Service-Request Analytics & Forecasting
+Independent analytics portfolio using public NYC 311 service-request data as proxies for demand and contact-driver analysis. Not customer-service conversation or contact-center data.
 Independent portfolio project by Mir Fuad, using public NYC 311 service-request data, June 1 to August 31, 2026, 1,006,899 requests.
 ## Projects
 - forecasting: Weekly demand forecasting. Trimmed 4-week moving average, average MAE 1,445 versus naive 1,725, 16.3 percent improvement across four rolling-origin splits.
@@ -6,3 +7,9 @@ Independent portfolio project by Mir Fuad, using public NYC 311 service-request 
 - simulation: Service-request driver analytics and forecasting simulation. Top drivers, forecast variance, workload scenarios at assumed 5, 8, and 10 minute AHT, and GenAI deflection scenarios labeled as scenarios only.
 ## Limitations
 Public 311 data only, 13 complete weeks, no seasonality, short public labels not customer conversations, AHT and deflection percents are assumptions, nothing deployed, no LLM agent or RAG built, no TD Bank customer data used.
+
+## Project files
+
+- **Forecasting:** [FINDINGS_V3.md](forecasting/FINDINGS_V3.md), [forecast_v3.py](forecasting/forecast_v3.py), [README_V3.md](forecasting/README_V3.md)
+- **Simulation:** [FINDINGS.md](simulation/FINDINGS.md), [simulation.py](simulation/simulation.py), [README.md](simulation/README.md)
+- **LLM classification:** [FINDINGS.md](llm-classification/FINDINGS.md), [classify.py](llm-classification/classify.py), [llm_results.csv](llm-classification/llm_results.csv)
