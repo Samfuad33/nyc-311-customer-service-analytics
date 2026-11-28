@@ -1,0 +1,14 @@
+week_start,requests,change_vs_prior_week,pct_change_vs_prior_week,z_score_sample_sd,flagged_event_week,events_in_week
+2026-06-01,80941,,,1.1,False,
+2026-06-08,78308,-2633.0,-3.25,0.44,False,
+2026-06-15,76342,-1966.0,-2.51,-0.06,True,"Juneteenth National Independence Day (federal holiday), 2026-06-19"
+2026-06-22,75982,-360.0,-0.47,-0.15,True,"NYC Pride March and PrideFest, 2026-06-28"
+2026-06-29,87511,11529.0,15.17,2.77,True,"Independence Day observed by federal employees, 2026-07-03; Independence Day (federal holiday), 2026-07-04; Macy's 4th of July Fireworks, 2026-07-04"
+2026-07-06,75874,-11637.0,-13.3,-0.18,False,
+2026-07-13,74237,-1637.0,-2.16,-0.6,False,
+2026-07-20,76111,1874.0,2.52,-0.12,False,
+2026-07-27,72495,-3616.0,-4.75,-1.04,False,
+2026-08-03,74506,2011.0,2.77,-0.53,False,
+2026-08-10,73269,-1237.0,-1.66,-0.84,False,
+2026-08-17,75957,2688.0,3.67,-0.16,False,
+2026-08-24,74158,-1799.0,-2.37,-0.62,True,"US Open qualifying begins, 2026-08-24; US Open qualifying, Aug 25, 2026-08-25; US Open qualifying, Aug 26, 2026-08-26; US Open qualifying, Aug 27, 2026-08-27"
